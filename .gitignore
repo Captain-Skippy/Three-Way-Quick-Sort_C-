@@ -1,0 +1,9 @@
+# CLion, Visual Studio and out-of-source CMake builds
+/.idea/
+/.vs/
+/cmake-build-*/
+/build/
+/out/
+
+# Profiler output when run from the project root
+/results.json
